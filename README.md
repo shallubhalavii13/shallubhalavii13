@@ -34,8 +34,6 @@
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shallubhalavi13&layout=compact&theme=tokyonight)
-
 ### 🤝 Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/shallu-bhalavi-96836b346/)
