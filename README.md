@@ -1,4 +1,3 @@
-# Shallu-Bhalavi
 
 <h1 align="center">Hi 👋, I'm Shallu Bhalavi</h1>
 <h3 align="center">Aspiring Data Scientist | Machine Learning & AI Enthusiast</h3>
